@@ -10,7 +10,7 @@ coreapi==2.3.3
 coreschema==0.0.4
 Django==2.2.24
 django-cors-headers==2.5.2
-django-filter==2.1.0
+django-filter==2.4.0
 django-rest-swagger==2.2.0
 djangorestframework==3.9.2
 dnspython==1.16.0
